@@ -20,7 +20,7 @@ knitr::opts_chunk$set(comment = "")
 
 # Introduction
 
-The biocompute package offers a toolkit to create, validate, and export BioCompute Objects (BCO). This package follows the tidyverse design principles and can be seamlessly used together with the other packages with similar designs.
+The biocompute package offers a toolkit to create, validate, and export [BioCompute Objects (BCO)](https://opensource.ieee.org/2791-object/ieee-2791-schema/). This package follows the tidyverse design principles and can be seamlessly used together with the other packages with similar designs.
 
 ```{r}
 library("biocompute")

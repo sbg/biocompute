@@ -18,7 +18,7 @@ vignette: >
 knitr::opts_chunk$set(comment = "")
 ```
 
-In this vignette, we will use the biocompute package to recreate the example Biocompute Object (HCV1a.json) used in the [BCO specification](https://github.com/biocompute-objects/BCO_Specification).
+In this vignette, we will use the biocompute package to recreate the example Biocompute Object (HCV1a.json) used in the [BCO specification](https://opensource.ieee.org/2791-object/ieee-2791-schema/).
 
 ```{r}
 library("biocompute")

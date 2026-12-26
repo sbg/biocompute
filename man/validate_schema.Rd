@@ -21,7 +21,7 @@ BioCompute Objects schema validator (v1.4.2)
 \note{
 JSON schema validators for BCO domains and complete BCO based on
 jsonvalidate. Refer to the
-\href{https://github.com/biocompute-objects/BCO_Specification/tree/1.4.2/ieee-2791-schema}{BioCompute Objects Schema}
+\href{https://opensource.ieee.org/2791-object/ieee-2791-schema/}{BioCompute Objects Schema}
 for specific JSON schemas.
 }
 \examples{
